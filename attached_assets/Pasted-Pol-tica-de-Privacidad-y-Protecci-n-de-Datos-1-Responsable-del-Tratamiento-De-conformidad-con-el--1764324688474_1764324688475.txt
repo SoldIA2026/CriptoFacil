@@ -1,0 +1,133 @@
+Política de Privacidad y Protección de Datos
+1. Responsable del Tratamiento
+De conformidad con el Reglamento General de Protección de Datos (RGPD) y la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), se informa:
+
+Responsable: SoldIA - Soluciones Digitales (Autónomo)
+Marca comercial: SoldIA - Soluciones Digitales
+Número de identificación: Disponible bajo solicitud
+Email de contacto: info@soldia.ai
+Finalidad: Gestión de consultas y propuestas comerciales
+2. Finalidad del Tratamiento
+Los datos personales facilitados a través del formulario de contacto serán tratados con las siguientes finalidades:
+
+Gestionar y responder a las consultas recibidas
+Elaborar propuestas personalizadas de servicios digitales
+Comunicarnos con usted para coordinar proyectos
+Enviar información sobre nuestros servicios (solo si lo autoriza expresamente)
+3. Tratamiento de Datos de Voz (Agente Virtual)
+Nuestro sitio web dispone de un agente de voz interactivo que procesa datos de audio con las siguientes características:
+
+3.1. Captura y Procesamiento
+Captura de audio: Al activar el agente de voz, se solicita permiso de acceso al micrófono del dispositivo
+Transcripción: El audio se transcribe a texto mediante Web Speech API del navegador. Dependiendo del navegador utilizado (Chrome, Edge, Safari, etc.), el audio puede ser enviado a servidores del proveedor del navegador (típicamente Google para Chrome/Edge) para realizar la transcripción mediante reconocimiento de voz en la nube
+Procesamiento conversacional: El texto transcrito se envía a OpenAI (GPT-4o-mini) para generar respuestas conversacionales
+Síntesis de voz: Las respuestas se convierten a audio mediante ElevenLabs para reproducción
+Importante: Al utilizar el agente de voz, usted acepta que su audio puede ser procesado por el proveedor de su navegador web para transcripción. Si desea evitar este procesamiento, puede desactivar el agente de voz y utilizar el formulario de contacto escrito.
+
+3.2. Finalidad del Tratamiento de Voz
+Proporcionar asistencia interactiva sobre nuestros servicios
+Facilitar información sobre criptomonedas y soluciones digitales
+Mejorar la experiencia de navegación del usuario
+3.3. Almacenamiento y Conservación
+El audio capturado NO se almacena en nuestros servidores. La información se procesa de la siguiente manera:
+
+Audio de voz: Se envía al proveedor del navegador (ej: Google para Chrome/Edge) para transcripción mediante reconocimiento de voz. El proveedor del navegador puede conservar el audio según su propia política de privacidad. SoldIA NO almacena el audio capturado
+Texto transcrito: Se envía temporalmente a OpenAI para generar respuestas. NO se almacena en nuestros servidores. OpenAI puede conservar datos según su política de retención (máximo 30 días para fines de seguridad y mejora del servicio)
+Respuestas generadas: Se sintetizan en audio mediante ElevenLabs y se reproducen. NO se almacenan
+Importante: SoldIA NO almacena grabaciones de audio ni transcripciones. Sin embargo, el proveedor de su navegador web (Google para Chrome/Edge, Apple para Safari, Microsoft para Edge, etc.) puede procesar y almacenar el audio según su propia política de privacidad. Le recomendamos consultar la política de privacidad de su navegador.
+
+3.4. Procesadores de Datos y Transferencias Internacionales
+⚠️ AVISO IMPORTANTE - Proveedor del navegador (Web Speech API): SoldIA NO tiene control sobre el procesamiento de audio realizado por el proveedor de su navegador web, ya que esta funcionalidad es proporcionada directamente por el navegador. Las garantías de protección de datos, ubicación de servidores y mecanismos de transferencia internacional los establece el proveedor del navegador, NO SoldIA. Antes de utilizar el agente de voz, debe consultar la política de privacidad de su navegador para verificar las garantías de protección de datos aplicables.
+
+Proveedor del navegador (Web Speech API): El reconocimiento de voz se realiza mediante servidores del proveedor del navegador
+Google (Chrome, Edge basado en Chromium):
+Ubicación: Servidores globales de Google (incluido EE.UU.)
+Garantías: Google participa en el EU-U.S. Data Privacy Framework
+Política de privacidad: policies.google.com/privacy
+Apple (Safari):
+Ubicación: SoldIA no puede confirmar - consulte la política de Apple
+Garantías de transferencia internacional: SoldIA no puede confirmar - consulte la política de Apple
+Política de privacidad: apple.com/legal/privacy
+Microsoft (Edge heredado):
+Ubicación: SoldIA no puede confirmar - consulte la política de Microsoft
+Garantías de transferencia internacional: SoldIA no puede confirmar - consulte la política de Microsoft
+Política de privacidad: privacy.microsoft.com
+OpenAI (GPT-4o-mini): Procesamiento del texto transcrito para generar respuestas conversacionales
+Ubicación: Estados Unidos
+Garantía de transferencia: Cláusulas Contractuales Tipo aprobadas por la Comisión Europea (Art. 46.2.c RGPD)
+Política de privacidad: openai.com/policies/privacy-policy
+ElevenLabs: Síntesis de voz (conversión de texto a audio para reproducción)
+Ubicación: Estados Unidos
+Garantía de transferencia: Cláusulas Contractuales Tipo aprobadas por la Comisión Europea (Art. 46.2.c RGPD)
+Política de privacidad: elevenlabs.io/privacy
+Las transferencias internacionales de datos a Estados Unidos se realizan bajo las garantías adecuadas establecidas en el RGPD, mediante Cláusulas Contractuales Tipo que aseguran un nivel de protección equivalente al europeo.
+
+3.5. Base Legal y Consentimiento
+La base legal para el tratamiento de datos de voz es el consentimiento expreso del usuario, otorgado al:
+
+Activar el agente de voz haciendo clic en el botón correspondiente
+Aceptar el permiso de acceso al micrófono solicitado por el navegador
+Puede retirar este consentimiento en cualquier momento desactivando el agente de voz o denegando el permiso del micrófono en la configuración de su navegador.
+
+4. Legitimación
+La base legal para el tratamiento de sus datos es el consentimiento expreso del interesado, otorgado mediante la aceptación de esta política de privacidad al marcar la casilla correspondiente en el formulario de contacto (Art. 6.1.a RGPD).
+
+5. Destinatarios de los Datos
+Sus datos personales serán tratados únicamente por SoldIA y sus colaboradores autorizados. Los datos podrán ser compartidos con:
+
+Proveedores de servicios tecnológicos necesarios para la gestión del sitio web (hosting, email)
+Agentes de IA utilizados para la elaboración de propuestas (con las debidas garantías de seguridad)
+No se cederán datos a terceros salvo obligación legal o consentimiento expreso del titular.
+
+6. Plazo de Conservación
+Los datos personales proporcionados se conservarán:
+
+Durante el tiempo necesario para gestionar su solicitud y elaborar la propuesta
+Posteriormente, hasta que usted solicite su supresión o retire su consentimiento
+En caso de establecer relación comercial, durante el plazo legal de conservación de documentación comercial (6 años desde la última interacción)
+7. Derechos del Usuario
+Usted tiene derecho a:
+
+Acceso: Conocer qué datos tratamos sobre usted
+Rectificación: Solicitar la corrección de datos inexactos
+Supresión: Solicitar la eliminación de sus datos
+Limitación: Limitar el tratamiento de sus datos
+Portabilidad: Recibir sus datos en formato estructurado
+Oposición: Oponerse al tratamiento de sus datos
+Retirada del consentimiento: Retirar el consentimiento en cualquier momento
+Para ejercer estos derechos, puede contactarnos en: info@soldia.ai
+
+Asimismo, le informamos de su derecho a presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es) si considera que el tratamiento no se ajusta a la normativa vigente.
+
+8. Medidas de Seguridad
+SoldIA ha implementado las medidas técnicas y organizativas necesarias para garantizar la seguridad de sus datos personales y evitar su alteración, pérdida, tratamiento o acceso no autorizado, entre ellas:
+
+Cifrado SSL/TLS en todas las comunicaciones web
+Base de datos PostgreSQL con cifrado y acceso restringido
+Copias de seguridad automáticas de los datos
+Control de acceso limitado únicamente al responsable del tratamiento
+Registro de actividad y accesos a datos personales
+9. Tratamiento Automatizado de Datos
+El responsable utiliza agentes de inteligencia artificial para la elaboración de propuestas comerciales. Este tratamiento automatizado tiene como finalidad:
+
+Analizar los requisitos del proyecto
+Generar propuestas técnicas personalizadas
+Optimizar tiempos de respuesta
+Todos los procesos automatizados están supervisados directamente por el responsable del tratamiento y usted tiene derecho a solicitar intervención humana en cualquier momento.
+
+10. Cookies y Tecnologías Similares
+Este sitio web no utiliza cookies de seguimiento ni analíticas de terceros. Únicamente se emplean cookies técnicas esenciales para el correcto funcionamiento del sitio web.
+
+11. Modificaciones de la Política
+El responsable se reserva el derecho a modificar la presente política de privacidad para adaptarla a novedades legislativas o jurisprudenciales. En tal caso, se anunciará en esta página los cambios introducidos con razonable antelación a su puesta en práctica.
+
+Última actualización: Octubre 2025
+
+✅ Has leído completamente la política de privacidad. Ahora puedes cerrar esta ventana y marcar la casilla en el formulario.
+
+© 2025 SoldIA. Todos los derechos reservados.
+
+Política de Privacidad
+Términos de Servicio
+Cookies
+Sitio web desarrollado con agentes IA avanzados

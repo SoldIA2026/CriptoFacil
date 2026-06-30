@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lato:wght@300;400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(224, 71%, 4%);
+  --foreground: hsl(213, 31%, 91%);
+  --card: hsl(224, 71%, 8%);
+  --card-foreground: hsl(213, 31%, 91%);
+  --popover: hsl(224, 71%, 8%);
+  --popover-foreground: hsl(213, 31%, 91%);
+  --primary: hsl(221, 83%, 53%);
+  --primary-foreground: hsl(210, 40%, 98%);
+  --secondary: hsl(158, 64%, 28%);
+  --secondary-foreground: hsl(222, 84%, 5%);
+  --muted: hsl(215, 28%, 17%);
+  --muted-foreground: hsl(218, 11%, 65%);
+  --accent: hsl(43, 96%, 56%);
+  --accent-foreground: hsl(222, 84%, 5%);
+  --destructive: hsl(0, 63%, 31%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --border: hsl(215, 28%, 17%);
+  --input: hsl(215, 28%, 17%);
+  --ring: hsl(221, 83%, 53%);
+  --chart-1: hsl(221, 83%, 53%);
+  --chart-2: hsl(158, 64%, 52%);
+  --chart-3: hsl(43, 96%, 56%);
+  --chart-4: hsl(147, 78%, 42%);
+  --chart-5: hsl(341, 75%, 51%);
+  --sidebar: hsl(224, 71%, 8%);
+  --sidebar-foreground: hsl(213, 31%, 91%);
+  --sidebar-primary: hsl(221, 83%, 53%);
+  --sidebar-primary-foreground: hsl(210, 40%, 98%);
+  --sidebar-accent: hsl(215, 28%, 17%);
+  --sidebar-accent-foreground: hsl(218, 11%, 65%);
+  --sidebar-border: hsl(215, 28%, 17%);
+  --sidebar-ring: hsl(221, 83%, 53%);
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Georgia', serif;
+  --font-mono: 'Menlo', monospace;
+  --radius: 0.75rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(221, 83%, 53%, 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(221, 83%, 53%, 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(221, 83%, 53%, 0.00), 0px 1px 2px -1px hsl(221, 83%, 53%, 0.00);
+  --shadow: 0px 2px 0px 0px hsl(221, 83%, 53%, 0.00), 0px 1px 2px -1px hsl(221, 83%, 53%, 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(221, 83%, 53%, 0.00), 0px 2px 4px -1px hsl(221, 83%, 53%, 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(221, 83%, 53%, 0.00), 0px 4px 6px -1px hsl(221, 83%, 53%, 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(221, 83%, 53%, 0.00), 0px 8px 10px -1px hsl(221, 83%, 53%, 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(221, 83%, 53%, 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-body antialiased bg-background text-foreground;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans;
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .crypto-glow {
+    box-shadow: 0 0 20px hsla(var(--primary), 0.3);
+  }
+
+  .floating-btn {
+    position: fixed;
+    bottom: 20px;
+    z-index: 1000;
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .whatsapp-btn {
+    right: 20px;
+    background: #25D366;
+  }
+
+  .telegram-btn {
+    right: 20px;
+    background: #0088CC;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes pulse-slow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+
+  .animate-pulse-slow {
+    animation: pulse-slow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .font-body {
+    font-family: 'Lato', sans-serif;
+  }
+
+  .hero-content {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+  }
+
+  .hero-content * {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  @keyframes marquee {
+    0% { transform: translate3d(100%, 0, 0); }
+    100% { transform: translate3d(-100%, 0, 0); }
+  }
+
+  .animate-marquee {
+    animation: marquee 28s linear infinite;
+  }
+
+  .neon-text {
+    color: #fff;
+    text-shadow: 
+      0 0 5px hsl(var(--primary)),
+      0 0 10px hsl(var(--primary)),
+      0 0 15px hsl(var(--primary)),
+      0 0 20px hsl(var(--primary)),
+      0 0 25px hsl(var(--primary));
+  }
+
+  .animate-float-slow {
+    animation: float-slow 8s ease-in-out infinite;
+  }
+
+  .animate-float-medium {
+    animation: float-medium 6s ease-in-out infinite;
+  }
+
+  .animate-float-fast {
+    animation: float-fast 4s ease-in-out infinite;
+  }
+
+  @keyframes float-slow {
+    0%, 100% { transform: translateY(0) translateX(0) rotate(0deg); }
+    25% { transform: translateY(-20px) translateX(10px) rotate(5deg); }
+    50% { transform: translateY(10px) translateX(-15px) rotate(-3deg); }
+    75% { transform: translateY(-15px) translateX(5px) rotate(2deg); }
+  }
+
+  @keyframes float-medium {
+    0%, 100% { transform: translateY(0) translateX(0) rotate(0deg); }
+    33% { transform: translateY(-25px) translateX(-10px) rotate(-7deg); }
+    66% { transform: translateY(15px) translateX(20px) rotate(4deg); }
+  }
+
+  @keyframes float-fast {
+    0%, 100% { transform: translateY(0) translateX(0) rotate(0deg); }
+    20% { transform: translateY(-15px) translateX(8px) rotate(3deg); }
+    40% { transform: translateY(10px) translateX(-12px) rotate(-2deg); }
+    60% { transform: translateY(-20px) translateX(-5px) rotate(6deg); }
+    80% { transform: translateY(8px) translateX(15px) rotate(-4deg); }
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2.5s ease-in-out infinite;
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { 
+      box-shadow: 0 4px 20px rgba(158, 64, 28, 0.5);
+      opacity: 1;
+      transform: scale(1);
+    }
+    50% { 
+      box-shadow: 0 4px 35px rgba(158, 64, 28, 1), 0 0 25px rgba(158, 64, 28, 0.8);
+      opacity: 0.85;
+      transform: scale(1.02);
+    }
+  }
+
+  .animate-fluctuate {
+    animation: fluctuate 3s ease-in-out infinite;
+  }
+
+  @keyframes fluctuate {
+    0%, 100% { 
+      transform: translateY(0px);
+    }
+    50% { 
+      transform: translateY(-8px);
+    }
+  }
+
+  .animate-border-pulse {
+    animation: border-pulse 1.5s ease-in-out infinite;
+  }
+
+  @keyframes border-pulse {
+    0%, 100% { 
+      border-color: #0055FF;
+    }
+    50% { 
+      border-color: #00AAFF;
+    }
+  }
+
+  /* Mobile fixes for iOS Safari and other mobile browsers */
+  @supports (-webkit-overflow-scrolling: touch) {
+    .mobile-fixed {
+      position: fixed !important;
+      top: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+      width: 100% !important;
+      transform: translateZ(0);
+      backface-visibility: hidden;
+      -webkit-transform: translateZ(0);
+      -webkit-backface-visibility: hidden;
+    }
+    
+    .mobile-warning-fixed {
+      position: fixed !important;
+      left: 0 !important;
+      right: 0 !important;
+      width: 100% !important;
+      transform: translateZ(0);
+      backface-visibility: hidden;
+      -webkit-transform: translateZ(0);
+      -webkit-backface-visibility: hidden;
+    }
+  }
+
+  /* Ensure proper z-index stacking on mobile */
+  @media (max-width: 768px) {
+    nav[class*="fixed"] {
+      position: fixed !important;
+      z-index: 9999 !important;
+    }
+    
+    div[class*="fixed"][class*="orange"] {
+      position: fixed !important;
+      z-index: 9998 !important;
+    }
+  }
+
+  /* Additional mobile viewport fix */
+  @media screen and (max-device-width: 768px) {
+    body {
+      -webkit-transform: translate3d(0, 0, 0);
+      transform: translate3d(0, 0, 0);
+      overflow-x: hidden;
+    }
+    
+    /* Force fixed positioning on mobile */
+    nav[style*="position: fixed"] {
+      position: fixed !important;
+      top: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+      width: 100% !important;
+      z-index: 9999 !important;
+      -webkit-transform: translateZ(0);
+      transform: translateZ(0);
+    }
+    
+    div[style*="position: fixed"][style*="orange"] {
+      position: fixed !important;
+      left: 0 !important;
+      right: 0 !important;
+      width: 100% !important;
+      z-index: 9998 !important;
+      -webkit-transform: translateZ(0);
+      transform: translateZ(0);
+    }
+  }
+
+  /* iOS Safari specific fixes */
+  @supports (-webkit-touch-callout: none) {
+    nav[style*="position: fixed"] {
+      position: fixed !important;
+      top: 0 !important;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      will-change: transform;
+    }
+    
+    div[style*="position: fixed"] {
+      position: fixed !important;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      will-change: transform;
+    }
+  }
+}
+
+/* Logo glow animation - outside @layer to work with inline styles */
+@keyframes logoGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 4px rgba(0,212,255,0.9)) drop-shadow(0 0 8px rgba(0,153,204,0.7)) drop-shadow(0 0 12px rgba(0,100,150,0.5));
+  }
+  50% {
+    filter: drop-shadow(0 0 10px rgba(0,212,255,1)) drop-shadow(0 0 20px rgba(0,153,204,0.9)) drop-shadow(0 0 30px rgba(0,100,150,0.7)) drop-shadow(0 0 40px rgba(0,80,120,0.5));
+  }
+}
+
+.logo-neon-glow {
+  filter: drop-shadow(0 0 4px rgba(0,212,255,0.9)) drop-shadow(0 0 8px rgba(0,153,204,0.7)) drop-shadow(0 0 12px rgba(0,100,150,0.5));
+  animation: logoGlow 3s ease-in-out infinite;
+}
